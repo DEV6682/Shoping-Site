@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "usr_f1c006d6ad8d",
+      "username": "Dev",
+      "passwordHash": "$2a$10$eY4XeUqRvbLVTYWi8lIyPu4fR6SkcrgNaBx307cenZ9T3O8jf9c5O",
+      "role": "admin"
+    }
+  ],
+  "products": [],
+  "orders": []
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orders — Admin · ShopMart</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <a href="/" class="brand"><span class="brand-mark">🛍️</span> ShopMart</a>
+      <a href="/admin/index.html" data-nav="dashboard">📊 Dashboard</a>
+      <a href="/admin/products.html" data-nav="products">📦 Products</a>
+      <a href="/admin/orders.html" class="active" data-nav="orders">🧾 Orders</a>
+      <a href="/" target="_blank">🌐 View store ↗</a>
+      <div class="spacer"></div>
+      <div class="me">
+        Signed in as <strong id="me-name">…</strong>
+        <button class="btn btn-ghost btn-sm" id="logout" style="display:block;width:100%;margin-top:.5rem;color:#cbd2ea">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1>Orders</h1>
+          <p>Review incoming orders and update their status.</p>
+        </div>
+        <select id="status-filter" style="width:auto;min-width:170px">
+          <option value="all">All statuses</option>
+          <option value="pending">Pending</option>
+          <option value="paid">Paid</option>
+          <option value="shipped">Shipped</option>
+          <option value="delivered">Delivered</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th></tr>
+          </thead>
+          <tbody id="order-rows">
+            <tr><td colspan="6" class="muted">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+  <script src="/js/shared.js"></script>
+  <script src="/js/admin-common.js"></script>
+  <script src="/js/orders-admin.js"></script>
+</body>
+</html>

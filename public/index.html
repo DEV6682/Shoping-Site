@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopMart — Online Shopping Mall</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand"><span class="brand-mark">🛍️</span> ShopMart</a>
+      <nav class="nav">
+        <a href="/admin/login.html" class="btn btn-ghost btn-sm" id="admin-link">Admin</a>
+        <button class="btn btn-sm" id="cart-btn">🛒 Cart <span class="cart-count" id="cart-count">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Everything you need, in one mall.</h1>
+      <p>Browse thousands of products across electronics, fashion, home and more. Fresh stock added daily.</p>
+      <a href="#catalog" class="btn">Start shopping →</a>
+    </section>
+
+    <section id="catalog">
+      <div class="toolbar">
+        <div class="search">
+          <input type="search" id="search" placeholder="Search products..." />
+        </div>
+        <select id="category"><option value="all">All categories</option></select>
+        <select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name: A–Z</option>
+        </select>
+      </div>
+
+      <p class="result-count" id="result-count">Loading…</p>
+      <div class="grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© <span id="year"></span> ShopMart. All rights reserved.</span>
+    <span>Need help? <a href="/admin/login.html">Admin login</a></span>
+  </footer>
+
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+
+  <script src="/js/shared.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Login — ShopMart</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="login-wrap">
+    <form class="login-card" id="login-form">
+      <div class="row" style="margin-bottom:1.2rem;gap:.6rem">
+        <span class="brand-mark">🛍️</span>
+        <a href="/" class="brand" style="font-size:1.1rem">ShopMart</a>
+      </div>
+      <h1>Admin login</h1>
+      <p class="sub">Sign in to manage products, images and stock.</p>
+
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" autocomplete="username" required placeholder="Enter username" />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" required placeholder="Enter password" />
+      </div>
+
+      <div id="error" class="hint" style="display:none;color:#b91c1c;border-color:rgba(239,68,68,.4);background:rgba(239,68,68,.06)"></div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%" id="submit">Sign in</button>
+
+      <div class="hint">
+        Default admin account:<br />
+        Username <code>Dev</code> &nbsp;·&nbsp; Password <code>123</code>
+      </div>
+    </form>
+  </div>
+
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+  <script src="/js/shared.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

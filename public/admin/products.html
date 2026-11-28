@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products — Admin · ShopMart</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <a href="/" class="brand"><span class="brand-mark">🛍️</span> ShopMart</a>
+      <a href="/admin/index.html" data-nav="dashboard">📊 Dashboard</a>
+      <a href="/admin/products.html" class="active" data-nav="products">📦 Products</a>
+      <a href="/admin/orders.html" data-nav="orders">🧾 Orders</a>
+      <a href="/" target="_blank">🌐 View store ↗</a>
+      <div class="spacer"></div>
+      <div class="me">
+        Signed in as <strong id="me-name">…</strong>
+        <button class="btn btn-ghost btn-sm" id="logout" style="display:block;width:100%;margin-top:.5rem;color:#cbd2ea">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1>Products</h1>
+          <p>Add items, upload images and manage stock quantities.</p>
+        </div>
+        <button class="btn btn-primary" id="new-product">＋ Add new product</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Product</th><th>Category</th><th>Price</th><th>Quantity</th><th>Status</th><th style="text-align:right">Actions</th></tr>
+          </thead>
+          <tbody id="product-rows">
+            <tr><td colspan="6" class="muted">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+  <script src="/js/shared.js"></script>
+  <script src="/js/admin-common.js"></script>
+  <script src="/js/products-admin.js"></script>
+</body>
+</html>

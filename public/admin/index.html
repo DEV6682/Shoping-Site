@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — ShopMart</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <a href="/" class="brand"><span class="brand-mark">🛍️</span> ShopMart</a>
+      <a href="/admin/index.html" class="active" data-nav="dashboard">📊 Dashboard</a>
+      <a href="/admin/products.html" data-nav="products">📦 Products</a>
+      <a href="/admin/orders.html" data-nav="orders">🧾 Orders</a>
+      <a href="/" target="_blank">🌐 View store ↗</a>
+      <div class="spacer"></div>
+      <div class="me">
+        Signed in as <strong id="me-name">…</strong>
+        <button class="btn btn-ghost btn-sm" id="logout" style="display:block;width:100%;margin-top:.5rem;color:#cbd2ea">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Overview of your store at a glance.</p>
+        </div>
+        <div class="row">
+          <a href="/admin/products.html" class="btn btn-primary">＋ Add product</a>
+        </div>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><div class="label">Products</div><div class="value accent" id="s-products">–</div></div>
+        <div class="stat"><div class="label">Orders</div><div class="value accent" id="s-orders">–</div></div>
+        <div class="stat"><div class="label">Revenue</div><div class="value accent" id="s-revenue">–</div></div>
+        <div class="stat"><div class="label">Low stock</div><div class="value" id="s-low">–</div></div>
+        <div class="stat"><div class="label">Out of stock</div><div class="value" id="s-out">–</div></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Recent order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th></tr></thead>
+          <tbody id="recent-orders">
+            <tr><td colspan="6" class="muted">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+  <script src="/js/shared.js"></script>
+  <script src="/js/admin-common.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
